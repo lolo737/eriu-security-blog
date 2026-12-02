@@ -67,6 +67,8 @@ Before you change anything, ask three questions: who is the source, where's the 
 - [The Register: Phew! AI hasn't broken encryption and thrown the world into chaos](https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561)
 - [Yahoo News Australia: Anthropic's AI has poked new holes in global cyber security](https://au.news.yahoo.com/anthropic-ai-poked-holes-global-011826249.html)
 - [Gadget Review: Elon Musk claims he's heard a frontier AI lab may have broken RSA-2048](https://www.gadgetreview.com/elon-musk-claims-hes-heard-a-frontier-ai-lab-may-have-broken-rsa-2048-security)
+- [Al Jazeera: Musk says 50-50 chance of sending uncrewed Starship to Mars by late 2026](https://www.aljazeera.com/news/2025/5/30/musk-says-50-50-chance-of-sending-uncrewed-starship-to-mars-by-late-2026)
+- [ScienceBlog: SpaceX's Mars deadlines, 2016 to 2028](https://scienceblog.com/t-spacex-mars-deadlines-2016-2018-2022-2026-2028/)
 - [Cloudflare: Is your domain using post-quantum encryption?](https://blog.cloudflare.com/post-quantum-visibility/)
 - [Google Security Blog: A new path for Kyber on the web](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html)
 
