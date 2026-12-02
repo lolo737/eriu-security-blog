@@ -61,6 +61,8 @@ Before you change anything, ask three questions: who is the source, where's the 
 
 - [Anthropic, formal-math/lattices: the four papers and their Lean 4 formalization (GitHub)](https://github.com/anthropics/formal-math/tree/main/lattices)
 - [Anthropic, paper 1: Galactic quasi-polynomial quantum algorithms for integral and module lattices (PDF)](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
+- [Associated Press (Kaitlyn Huamani): Anthropic says it found a theoretical way to crack encryption that protects the internet](https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596)
+- [Anthropic, the four papers (GitHub folder)](https://github.com/anthropics/formal-math/tree/main/lattices/papers)
 - [Cryptography Incident Review Group: Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
 - [BleepingComputer: Anthropic cryptography disclosure draws backlash after RSA panic](https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/)
 - [Fortune: After Musk's RSA rumor, Anthropic says unreleased Claude found a theoretical post-quantum attack](https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/)
