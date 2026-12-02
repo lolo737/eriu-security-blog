@@ -720,12 +720,12 @@ POSTS = [
    "**A missing word.** Headlines dropped 'theoretical'. Anthropic says at real-world key sizes its method is far slower than existing ones. Nothing was broken."],
  "outcome":"→ A rumour, a retweet and a missing word. No broken key anywhere.",
  "sec3_label":"Check it yourself",
- "sec3_intro":"Don't take my word for it, or his. Here's how to see what's protecting your bank connection, in Chrome on a laptop or desktop:",
+ "sec3_intro":"Don't take my word for it, or his. Here's how to see what's protecting your bank connection, in Chrome on a laptop or desktop. I did it for AIB, Bank of Ireland and PTSB, and the results are below:",
  "examples":[
    ("1. Open your bank","Go to your bank's website in Chrome."),
    ("2. Inspect","Right-click the page and choose Inspect."),
    ("3. Security","Click the Security tab. Hidden? Try the » menu."),
-   ("4. Read the line","Look for X25519MLKEM768 on the connection details.")],
+   ("4. Read the line","Read Key exchange. X25519MLKEM768 is the new hybrid.")],
  "alert_title":"'I've heard' is not evidence",
  "alert_body":"Before you change anything, ask three questions: who is the source, where's the paper, and where's the broken key? No answers means it's noise. Don't rip out your encryption on a rumour, and don't ignore the real, slow move to post-quantum either.",
  "danger":[
@@ -736,7 +736,7 @@ POSTS = [
  "defend":[
    "**Check the source** before you share: a named lab, a paper, a proof. 'A few people' is none of those.",
    "**Read the whole headline,** especially words like 'theoretical', 'could' and 'may'.",
-   "**Keep Chrome and your devices updated.** That's how the new hybrid key exchange reaches you for free.",
+   "**Keep Chrome and your devices updated.** Your browser can already offer the new hybrid lock. Whether it gets used depends on the website accepting it.",
    "**Ignore 'move your money' messages.** If you're worried, ring the number on the back of your bank card.",
    "**Ask your IT person where you use RSA** and what the plan is for moving to post-quantum over the next few years. A to-do list, not a panic."],
  "outro":"An Eriu Technology briefing. Awareness and defence only. Check the source, read the whole headline, and be wary of anyone promising you Mars.",

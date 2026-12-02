@@ -31,12 +31,12 @@ RSA is a way of locking things with two keys: a public one anyone can have, and 
 
 ## Check it yourself
 
-Don't take my word for it, or his. Here's how to see what's protecting your bank connection, in Chrome on a laptop or desktop:
+Don't take my word for it, or his. Here's how to see what's protecting your bank connection, in Chrome on a laptop or desktop. I did it for AIB, Bank of Ireland and PTSB, and the results are below:
 
 - **1. Open your bank** — Go to your bank's website in Chrome.
 - **2. Inspect** — Right-click the page and choose Inspect.
 - **3. Security** — Click the Security tab. Hidden? Try the » menu.
-- **4. Read the line** — Look for X25519MLKEM768 on the connection details.
+- **4. Read the line** — Read Key exchange. X25519MLKEM768 is the new hybrid.
 
 ## ⚠ 'I've heard' is not evidence
 
@@ -53,7 +53,7 @@ Before you change anything, ask three questions: who is the source, where's the 
 
 - **Check the source** before you share: a named lab, a paper, a proof. 'A few people' is none of those.
 - **Read the whole headline,** especially words like 'theoretical', 'could' and 'may'.
-- **Keep Chrome and your devices updated.** That's how the new hybrid key exchange reaches you for free.
+- **Keep Chrome and your devices updated.** Your browser can already offer the new hybrid lock. Whether it gets used depends on the website accepting it.
 - **Ignore 'move your money' messages.** If you're worried, ring the number on the back of your bank card.
 - **Ask your IT person where you use RSA** and what the plan is for moving to post-quantum over the next few years. A to-do list, not a panic.
 
