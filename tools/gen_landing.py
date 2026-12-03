@@ -16,8 +16,12 @@ cards = [
 for p in POSTS:
     cards.append(("./%s/"%p["slug"], "./%s/%s.png"%(p["slug"],p["slug"]), p["title"], p["tagline"], p["subtitle"]))
 
+cards.append(("./the-deeds-of-november/","./the-deeds-of-november/the-deeds-of-november.png","The Deeds of November",
+   "RSA: bent, not broken.",
+   "The AI factoring race, the rumours that outran the facts, and what to actually check in your own business. Day by day, with sources."))
+
 # Pinned order: newest briefing first, with "Command Not Found" directly underneath it.
-_pin = ["./fur-coat-no-knickers/", "./rsa-not-broken/", "./you-couldnt-make-it-up-if-you-tried/", "./command-not-found/"]
+_pin = ["./the-deeds-of-november/", "./fur-coat-no-knickers/", "./rsa-not-broken/", "./you-couldnt-make-it-up-if-you-tried/", "./command-not-found/"]
 cards = [c for k in _pin for c in cards if c[0] == k] + [c for c in cards if c[0] not in _pin]
 
 card_html = ""

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Deeds of November</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>/* plan: Eriu house style (dark cyber, teal to black). Single theme by choice. Layout: 720px article column, poster panel, light calendar card in the user's own template look */
+:root{--cyan:#00dbcc;--amber:#ffb81a;--red:#f54447;--green:#40ea99;--ink:#d7e7ea;--muted:#8aa0a6;--panel:#0a1a1c;--line:#17363a;
+--anton:"Anton","Oswald",Impact,sans-serif;--head:"Oswald","Arial Narrow",Impact,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html{background:#000;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100%;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;background:linear-gradient(180deg,#073b38 0%,#031c1d 28%,#000 70%) fixed #000}
+a{color:var(--cyan);text-underline-offset:3px}
+a:focus-visible,.scroll:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.col{max-width:720px;margin:0 auto;padding:34px 18px 0}
+.wide{max-width:1040px;margin:0 auto;padding:0 18px}
+.kicker{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0 0 10px}
+.glitch{position:relative;display:block;font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:.98;text-wrap:balance;text-shadow:-3px 0 var(--red),3px 0 var(--cyan),0 0 22px rgba(0,219,204,.35)}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;overflow:hidden;text-shadow:none;pointer-events:none}
+.glitch::before{color:var(--red);transform:translate(-4px,0);clip-path:inset(0 0 62% 0);animation:g1 3.4s infinite steps(1)}
+.glitch::after{color:var(--cyan);transform:translate(4px,0);clip-path:inset(58% 0 0 0);animation:g2 2.9s infinite steps(1)}
+@keyframes g1{0%{clip-path:inset(0 0 62% 0)}20%{clip-path:inset(30% 0 40% 0)}40%{clip-path:inset(0 0 80% 0)}60%{clip-path:inset(55% 0 10% 0)}80%{clip-path:inset(10% 0 60% 0)}100%{clip-path:inset(0 0 62% 0)}}
+@keyframes g2{0%{clip-path:inset(58% 0 0 0)}25%{clip-path:inset(10% 0 70% 0)}50%{clip-path:inset(70% 0 5% 0)}75%{clip-path:inset(35% 0 35% 0)}100%{clip-path:inset(58% 0 0 0)}}
+h1.glitch{font-size:clamp(46px,11vw,92px);margin:0 0 14px}
+.sub{font-size:20px;color:var(--muted);margin:0 0 6px;max-width:60ch}
+.intro p{margin:0 0 16px}
+.intro p:first-of-type{font-size:20px;color:#eef7f8}
+h2{font-family:var(--head);font-weight:600;text-transform:uppercase;font-size:clamp(28px,5vw,38px);letter-spacing:.02em;color:var(--cyan);margin:52px 0 10px;line-height:1.05;text-wrap:balance}
+h3{font-family:var(--head);font-weight:500;font-size:23px;margin:2px 0 4px;letter-spacing:.01em}
+.label{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+/* poster */
+.poster{position:relative;margin:34px auto 0;max-width:720px;padding:34px 26px 28px;border:1.5px solid var(--cyan);border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#06504b,#02100f 70%);isolation:isolate}
+.poster::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px)}
+.poster::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 0 120px rgba(0,0,0,.7)}
+.poster>*{position:relative;z-index:1}
+.poster .glitch{font-size:clamp(40px,10vw,76px);text-align:center}
+.tag{font-family:var(--head);font-size:clamp(22px,5vw,30px);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);text-align:center;margin:12px 0 4px}
+.psub{text-align:center;color:var(--ink);margin:0 auto 22px;max-width:46ch;font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{border:1.5px solid;border-radius:14px;padding:14px 16px;background:rgba(0,0,0,.35)}
+.stat b{display:block;font-family:var(--head);font-weight:700;font-size:44px;line-height:1}
+.stat span{display:block;font-size:14.5px;line-height:1.4;margin-top:6px;color:var(--ink)}
+.s-cyan{border-color:var(--cyan)}.s-cyan b{color:var(--cyan)}
+.s-green{border-color:var(--green)}.s-green b{color:var(--green)}
+.s-amber{border-color:var(--amber)}.s-amber b{color:var(--amber)}
+.s-red{border-color:var(--red)}.s-red b{color:var(--red)}
+.pfoot{margin-top:18px;text-align:center;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+/* events */
+.list{display:grid;gap:14px;margin:18px 0}
+.ev{background:var(--panel);border:1.5px solid var(--line);border-left-width:6px;border-radius:14px;padding:14px 18px}
+.ev.done{border-left-color:var(--cyan)}.ev.claim{border-left-color:var(--amber)}.ev.rumour{border-left-color:var(--red)}
+.top{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.top time{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.chip{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border:1.5px solid;border-radius:20px}
+.chip.done{color:var(--cyan)}.chip.claim{color:var(--amber)}.chip.rumour{color:var(--red)}
+.ev p{margin:4px 0;font-size:16px}.src{font-size:14px;color:var(--muted)}
+/* explainer */
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:14px 0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 12px 50px;margin:0}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border:1.5px solid var(--cyan);border-radius:50%;display:grid;place-items:center;font-family:var(--head);font-size:18px;color:var(--cyan)}
+.outcome{border:1.5px solid var(--cyan);border-radius:14px;padding:12px 16px;background:rgba(0,219,204,.07);margin:6px 0 0;font-weight:500}
+.ex{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
+.ex div{border:1.5px solid var(--amber);border-radius:14px;padding:12px 14px;background:var(--panel)}
+.ex strong{display:block;font-family:var(--head);font-weight:500;color:var(--amber);font-size:20px;letter-spacing:.02em}
+.ex span{font-size:15px}
+.callout{border:2px solid var(--red);border-radius:14px;background:rgba(245,68,71,.1);padding:16px 18px;margin:26px 0}
+.callout h3{color:var(--red);text-transform:uppercase;letter-spacing:.04em}
+.callout p{margin:6px 0 0}
+ul.dg,ul.df{padding:0;list-style:none;margin:12px 0}
+ul.dg li,ul.df li{position:relative;padding:0 0 9px 26px}
+ul.dg li::before,ul.df li::before{content:"";position:absolute;left:2px;top:9px;width:10px;height:10px;border-radius:50%}
+ul.dg li::before{background:var(--red)}ul.df li::before{background:var(--green)}
+.opinion{border:1.5px dashed var(--amber);border-radius:14px;padding:14px 18px;margin:22px 0;background:rgba(255,184,26,.06)}
+.opinion h3{color:var(--amber)}
+.tablewrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;min-width:620px;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.outro{font-style:italic;color:var(--muted);margin-top:26px}
+ul.srcs{padding-left:20px;font-size:15px}ul.srcs li{margin:6px 0}
+footer{max-width:720px;margin:44px auto 0;padding:24px 18px 60px;color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:520px){body{font-size:16.5px}.stats,.ex{grid-template-columns:1fr}}
+
+.top time{font-family:var(--anton);font-size:clamp(40px,8vw,56px);line-height:1;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);text-shadow:0 0 18px currentColor}
+.ev.done time{color:var(--cyan)}.ev.claim time{color:var(--amber)}.ev.rumour time{color:var(--red)}
+.top .chip{align-self:center}
+figure.shot{margin:18px 0 8px;text-align:center}
+figure.shot img{display:block;max-width:100%;height:auto;margin:0 auto}
+figure.shot figcaption{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted);margin-top:4px}
+.topbar{max-width:720px;margin:0 auto;padding:20px 18px 0;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.topbar a{color:var(--cyan);text-decoration:none}
+</style></head><body>
+<div class="topbar"><a href="../">&larr; All briefings</a></div>
+<main>
+<div class="col intro">
+<p class="kicker">Eriu Technology · Security briefing · 3 December 2026</p>
+<h1 class="glitch" data-text="The Deeds of November">The Deeds of November</h1>
+<p class="sub">RSA, the AI factoring race, and the rumours that outran the facts.</p>
+<p>A video came round this week telling me that every word I ever sent over Signal is sitting in a data centre in Utah, and that AI is chewing through RSA like a dog through a Dairy Milk. I watched it twice. Then I went and read the sources.</p>
+<p>Half of it was true, which is the whole problem. Records fell in September, DeepMind published something on the sixth, and by the twenty-fourth the internet had decided RSA was dead and buried and somebody should ring a priest.</p>
+<p>RSA is not broken. The old, small keys are getting cheaper to attack, and that is the part your business should act on.</p>
+</div>
+
+<div class="col" style="padding-top:0">
+<section class="poster" aria-label="Poster">
+<h2 class="glitch" data-text="The Deeds of November" style="margin:0;color:var(--ink)">The Deeds of November</h2>
+<p class="tag">RSA: bent, not broken</p>
+<p class="psub">AI got much cheaper at factoring in 2026. The maths behind your 2048-bit keys has not moved.</p>
+<div class="stats">
+<div class="stat s-cyan"><b>895</b><span>bits: the biggest RSA challenge number listed as factored (12 Nov)</span></div>
+<div class="stat s-green"><b>2,048</b><span>bits: what real keys use today. No public break</span></div>
+<div class="stat s-amber"><b>1,600×</b><span>DeepMind's theoretical estimate for forging on legacy RSA-1024</span></div>
+<div class="stat s-red"><b>0</b><span>verified algorithms that factor in polynomial time. Only rumours</span></div>
+</div>
+<p class="pfoot">Eriu Technology · Plain-English security · eriu.tech</p>
+</section>
+</div>
+
+<div class="col">
+<h2>Where it started: The Guardian, 2013</h2>
+<figure class="shot"><img src="img/guardian-pink.png" width="1050" height="1440" alt="Screenshot of the top of The Guardian's September 2013 article, Revealed: how US and UK spy agencies defeat internet privacy and security, with its standfirst and opening paragraphs"><figcaption>The original, as captured on 3 December 2026. The page carries a "more than 13 years old" banner.</figcaption></figure>
+<p>This is the Snowden story that every "they've broken encryption" video leans on. Read it properly and it says something narrower than the videos do. The files describe a long NSA and GCHQ campaign against encryption: supercomputers for brute force, influence over international standards, and secret arrangements with technology companies that left weaknesses in commercial products. It reports a 2010 breakthrough that made vast amounts of tapped internet traffic newly readable, and a programme costing about $250 million a year to covertly influence product designs.</p>
+<p>What it does not say is that the RSA maths was cracked. The weak points were in standards, products and partnerships. That is the same shape as the opinion box further down, and it is why the 2026 factoring records, impressive as they are, are a different story.</p>
+</div>
+
+<div class="col">
+<h2>Day by day</h2>
+<p>Everything below happened in November. Where a date is shaky, the card says so.</p>
+<div class="list">
+
+<article class="ev claim"><div class="top"><time datetime="2026-11-06">6 Nov</time><span class="chip claim">Announced</span></div>
+<h3>DeepMind finds two weaknesses in legacy RSA-1024</h3>
+<p>AI agents under human supervision found a signature-forgery method (about 1,600 times better, a theoretical estimate for a short digest) and a batch-factoring method (about 30 times cheaper per extra key, not implemented). DeepMind says keys of 2048 bits and above are not affected.</p>
+<p class="src"><a href="https://cryptobriefing.com/google-deepmind-ai-rsa-1024-bit-weaknesses/">CryptoBriefing</a> · <a href="https://interestingengineering.com/ai-robotics/1600x-faster-google-deepmind-agents-expose-weaknesses-in-older-encryption-methods">Interesting Engineering</a></p></article>
+
+<article class="ev done"><div class="top"><time datetime="2026-11-12">12 Nov</time><span class="chip done">Listed, one source</span></div>
+<h3>RSA-270 factored (895 bits)</h3>
+<p>Wikipedia's tables list Eric Lu of Cognition as the factorer on this date. I found no news article or primary post to back it up, so treat the date as listed, not nailed down. The video's screenshot leaves it out.</p>
+<p class="src"><a href="https://en.wikipedia.org/wiki/RSA_Factoring_Challenge">Wikipedia, RSA Factoring Challenge</a></p></article>
+
+<article class="ev rumour"><div class="top"><time datetime="2026-11-17">17 Nov</time><span class="chip rumour">Reported, unverified</span></div>
+<h3>Lattice Frontier Workshop, MIT CSAIL</h3>
+<p>An invitation-only meeting. AI commentator Andrew Curran says Anthropic presented a major theoretical lattice result. Anthropic is not quoted, and the reports describe no practical attack on anything deployed.</p>
+<p class="src"><a href="https://techbytes.app/posts/anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis/">TechBytes</a> · <a href="https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest">Cointelegraph</a></p></article>
+
+<article class="ev rumour"><div class="top"><time datetime="2026-11-21">21 Nov</time><span class="chip rumour">Rumour</span></div>
+<h3>The first "factoring might be close" post</h3>
+<p>An X account passed on a friend's hint that a polynomial-time factoring algorithm could be near. No evidence offered. A tracker checking on 22 November found no verified algorithm.</p>
+<p class="src"><a href="https://kingy.ai/?p=938617">Kingy.ai</a></p></article>
+
+<article class="ev rumour"><div class="top"><time datetime="2026-11-24">24 Nov</time><span class="chip rumour">Rumour</span></div>
+<h3>Aaronson says he keeps hearing it too</h3>
+<p>In a blog comment that night, Scott Aaronson said he had heard that OpenAI, Anthropic or both had factoring in polynomial time, and that he was virtually certain AI labs hold cryptography "bombshells". Neither lab has confirmed anything, and he later said what he is sure of falls well short of fast factoring.</p>
+<p class="src"><a href="https://pbxscience.com/?p=26126">PBX Science</a> · <a href="https://letsdatascience.com/news/scott-aaronson-says-ai-labs-hold-unconfirmed-cryptography-bo-adddba8a">Let's Data Science</a></p></article>
+
+<article class="ev claim"><div class="top"><time datetime="2026-11-25">25 Nov</time><span class="chip claim">Claimed, unreviewed</span></div>
+<h3>Google's Cogentic factoring paper</h3>
+<p>Google Research posted six agent-written maths papers. The lead one claims a proven factoring running time of L[1/3, 105], a result about how fast factoring can be proven to go. It does not break modern encryption, and no outside mathematician had verified it when it was reported.</p>
+<p class="src"><a href="https://www.rdworldonline.com/google-cogentic-ai-integer-factoring-bounds-lean-proofs/">R&amp;D World</a> · <a href="https://ai-tldr.dev/releases/google-cogentic-factoring-discrete-log-papers/">AI/TLDR</a></p></article>
+
+<article class="ev claim"><div class="top"><time datetime="2026-11-29">29 Nov</time><span class="chip claim">Confirmed to exist</span></div>
+<h3>Cryptography Incident Review Group announced</h3>
+<p>Twenty-one experts, including lattice researchers, set up to review cryptanalytic advances and advise on disclosure. Steve Weis says it is not officially affiliated with Anthropic. One member called many of the AI-cryptography rumours false.</p>
+<p class="src"><a href="https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest">Cointelegraph</a></p></article>
+
+<article class="ev rumour"><div class="top"><time datetime="2026-11-30">30 Nov</time><span class="chip rumour">Could not confirm</span></div>
+<h3>"Anthropic disclosed a lattice breakthrough"</h3>
+<p>The last row of the screenshot. I found no disclosure dated 30 November. The nearest thing is the reported 17 November talk, written up on 29 November. The one published lattice result is July's attack on the HAWK signature scheme, which Anthropic says does not extend to lattice cryptography in general.</p>
+<p class="src"><a href="https://www.anthropic.com/news/discovering-cryptographic-weaknesses">Anthropic, July post</a></p></article>
+</div>
+
+<h2>What it actually is</h2>
+<p>RSA protects a lot of the internet's logins, certificates and signatures. Its safety rests on one lopsided fact: multiplying two huge prime numbers is easy, and getting them back from the answer is brutally hard. That second job is called factoring. November was the month AI got a lot better at the engineering around it.</p>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li>Your key holds a public number that is the product of two secret primes.</li>
+<li>An attacker needs those primes back, which means factoring a number hundreds of digits long.</li>
+<li>AI coding agents took the classic factoring software, rewrote it for graphics chips and tuned it across thousands of them.</li>
+<li>The record numbers fell, because the cost of running the old method dropped, not because the method changed.</li>
+</ol>
+<p class="outcome">→ Small keys look like a budget line. Big keys are exactly as far away as before.</p>
+
+<h2>Where it hits</h2>
+<p>Common places that still carry old 1024-bit RSA keys. Check these, in this order.</p>
+<div class="ex">
+<div><strong>Email signing keys</strong><span>Plenty of domains still publish 1024-bit DKIM keys.</span></div>
+<div><strong>Old VPN and firewall certificates</strong><span>Set up years ago, never revisited.</span></div>
+<div><strong>Legacy signing keys</strong><span>Code, documents and update packages signed long ago.</span></div>
+<div><strong>Forgotten devices</strong><span>Printers, cameras and routers that never got a firmware update.</span></div>
+</div>
+
+<div class="callout"><h3>Check for 1024-bit RSA this week</h3>
+<p>Nothing published in November touches 2048-bit keys. The 1024-bit ones are the ones with a real, if theoretical, price drop. Find them and replace them.</p></div>
+
+<h2>Why it's dangerous</h2>
+<ul class="dg">
+<li>A forged signature can make a fake update, invoice or document look genuine.</li>
+<li>Batch factoring gets cheaper per key, so an attacker with many keys to chew through benefits most.</li>
+<li>Scrambled data stolen today can be read later if the key is weak. That is harvest now, decrypt later.</li>
+<li>Panic is a risk too. People swap to unvetted apps because a screenshot told them everything is broken.</li>
+</ul>
+
+<h2>How you stop it</h2>
+<ul class="df">
+<li>List every RSA key and certificate you run, with its size and who owns it.</li>
+<li>Replace any 1024-bit key with 2048-bit or larger, or move to elliptic-curve keys.</li>
+<li>Turn on 2048-bit DKIM for every sending domain.</li>
+<li>Keep your devices patched, and retire anything that no longer gets updates.</li>
+<li>Check the date and the source of any alarming screenshot before you act on it.</li>
+</ul>
+
+<h2>Does any of this touch Signal?</h2>
+<p>Not through RSA. <a href="https://signal.org/blog/pqxdh/">Signal says it does not use the RSA cryptosystem</a>, and since 2023 its key exchange has combined X25519 with the Kyber lattice scheme, so an attacker would have to break both. A confirmed, practical break of Kyber would be the thing to watch. Nothing published so far is that.</p>
+
+<div class="opinion"><h3>Opinion: the "someone got to RSA" theory</h3>
+<p>This is a belief, not a finding. The idea is that you would not crack the maths, you would compromise a person or a vendor. There is real precedent for the vendor half: <a href="https://blog.citp.princeton.edu/?p=9479">Reuters reported that the NSA paid RSA $10 million</a> to make a flawed random number generator the default in its BSAFE toolkit, which RSA denied was a secret deal. That targeted a random number generator, not the RSA maths, and it was a company contract rather than one individual. RSA the algorithm has been public since 1977, so there is no single maintainer to turn. I found no evidence about any individual, and this piece names nobody on purpose.</p></div>
+
+<h2>Where the screenshot's table came from</h2>
+<p>I could not trace it. The video shows it as a dark-mode screengrab with no author, link or date, and I found no page that publishes it as written. It reads like chat-assistant output, but that is a guess. So each row was checked against outside sources.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Screenshot row</th><th>Verdict</th><th>Best source</th></tr></thead>
+<tbody>
+<tr><td>3 Sep: Devin helped factor RSA-260</td><td>Checks out</td><td><a href="https://cognition.com/blog/factoring-rsa-260">Cognition</a></td></tr>
+<tr><td>19 Sep: Claude helped factor RSA-896, up to 2,048 GPUs, about ten days</td><td>Checks out</td><td><a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">PostQuantum</a></td></tr>
+<tr><td>6 Nov: DeepMind cheaper attacks on legacy RSA-1024</td><td>Checks out, theory only</td><td><a href="https://cryptobriefing.com/google-deepmind-ai-rsa-1024-bit-weaknesses/">CryptoBriefing</a></td></tr>
+<tr><td>24 Nov: rumours of polynomial-time factoring</td><td>Rumour exists, claim unverified</td><td><a href="https://pbxscience.com/?p=26126">PBX Science</a></td></tr>
+<tr><td>25 Nov: Google AI research on factoring bounds</td><td>Checks out, unreviewed</td><td><a href="https://www.rdworldonline.com/google-cogentic-ai-integer-factoring-bounds-lean-proofs/">R&amp;D World</a></td></tr>
+<tr><td>29 Nov: group of 21 formed to coordinate disclosure</td><td>Mostly checks out. It is a review group, not a disclosure body</td><td><a href="https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest">Cointelegraph</a></td></tr>
+<tr><td>30 Nov: Anthropic disclosed a lattice breakthrough</td><td>Not confirmed</td><td>Nothing found</td></tr>
+<tr><td>Missing: 12 Nov RSA-270</td><td>Listed on Wikipedia only</td><td><a href="https://en.wikipedia.org/wiki/RSA_numbers">Wikipedia</a></td></tr>
+</tbody></table></div>
+
+<p class="outro">RSA isn't dead. It's just had a very busy month, and a lot of people with a lot of opinions.</p>
+
+<h2>Sources</h2>
+<ul class="srcs">
+<li><b>Liz, the developer:</b> the video this piece responds to. No link yet, so add it here before publishing.</li>
+<li><a href="https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security">The Guardian, 5 September 2013: Revealed: how US and UK spy agencies defeat internet privacy and security</a></li>
+<li>The screenshot table: untraced, checked row by row above.</li>
+<li><a href="https://cognition.com/blog/factoring-rsa-260">Cognition, Factoring RSA-260</a> · <a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">PostQuantum, RSA-896</a> · <a href="https://en.wikipedia.org/wiki/RSA_numbers">Wikipedia, RSA numbers</a></li>
+<li><a href="https://cryptobriefing.com/google-deepmind-ai-rsa-1024-bit-weaknesses/">CryptoBriefing, DeepMind and RSA-1024</a> · <a href="https://www.rdworldonline.com/google-cogentic-ai-integer-factoring-bounds-lean-proofs/">R&amp;D World, Cogentic</a> · <a href="https://pbxscience.com/?p=26126">PBX Science, Aaronson</a></li>
+<li><a href="https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest">Cointelegraph, lattice report and review group</a> · <a href="https://techbytes.app/posts/anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis/">TechBytes</a> · <a href="https://www.anthropic.com/news/discovering-cryptographic-weaknesses">Anthropic, cryptographic weaknesses</a></li>
+<li><a href="https://signal.org/blog/pqxdh/">Signal, PQXDH</a> · <a href="https://blog.citp.princeton.edu/?p=9479">Princeton CITP, RSA and Dual_EC</a></li>
+</ul>
+</div>
+</main>
+<footer>Eriu Technology · Checked 3 December 2026</footer>
+</body></html>
